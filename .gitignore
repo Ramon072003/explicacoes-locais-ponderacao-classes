@@ -1,0 +1,4 @@
+resultados_cinco_dobras/
+*.npz
+*.xls
+__pycache__/
